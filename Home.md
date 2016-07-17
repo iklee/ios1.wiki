@@ -4,3 +4,4 @@ Welcome to the ios1 wiki!
 ![](image/guide.png)
 
 ![](ios1/image/guide.png)
+/Users/lee/Workspace/github_test/ios1/image/guide.png
