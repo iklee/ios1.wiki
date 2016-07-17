@@ -1,2 +1,2 @@
-[image/guide.png] Welcome to the ios1 wiki!
-
+Welcome to the ios1 wiki!
+[[image/guide.png]]
