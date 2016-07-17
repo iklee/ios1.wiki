@@ -1,9 +1,4 @@
 Welcome to the ios1 wiki!
-[[ios1/image/guide.png]]
 
-![](image/guide.png)
-
-![](ios1/image/guide.png)
-/Users/lee/Workspace/github_test/ios1/image/guide.png
-
+# 최초 GIT 세팅
 ![](https://github.com/iklee/ios1/blob/master/image/guide.png)
